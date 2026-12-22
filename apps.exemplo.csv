@@ -1,0 +1,4 @@
+Pacote;Nome;Loja;Restaurar;Instalada_em;Versao;Notas
+org.exemplo.app;Aplicacao de exemplo;Play;Sim;2026-01-01;1.0;
+org.exemplo.jogo;Jogo de exemplo;Play;Sim;2026-01-02;2.3;APK dividido
+org.exemplo.antiga;Aplicacao que nao se quer migrar;Outra;Nao;2026-01-03;0.9;fica de fora do backup

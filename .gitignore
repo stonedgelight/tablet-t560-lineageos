@@ -1,0 +1,17 @@
+# Backups: dados privados das aplicações, palavras-passe das redes Wi-Fi,
+# nomes de contas e a partição EFS. Nunca vão para o repositório.
+backup*/
+
+# Catálogo real e inventários: a lista das aplicações do tablet
+apps.csv
+inventario_*.csv
+
+# Registos de execução: têm o IP do tablet, o identificador do cartão,
+# o número de série e caminhos do PC
+*.log
+
+# APK descarregados e ficheiros de terceiros
+downloads/
+*.apk
+*.zip
+*.img
